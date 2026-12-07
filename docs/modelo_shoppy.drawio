@@ -1,34 +1,34 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="4yAgugjWV3QZfKtg07O5">
-    <mxGraphModel dx="1526" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+    <mxGraphModel dx="910" dy="605" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-9" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="110" width="120" x="250" y="270" as="geometry" />
+          <mxGeometry height="110" width="140" x="240" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-2" parent="7bdyYe0ZU_4q4Un0UnQl-9" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Proveedor" vertex="1">
-          <mxGeometry height="30" width="120" as="geometry" />
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-2" parent="7bdyYe0ZU_4q4Un0UnQl-9" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="proveedores" vertex="1">
+          <mxGeometry height="30" width="140" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-5" parent="7bdyYe0ZU_4q4Un0UnQl-9" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Id INT PRIMARY KEY&lt;div&gt;Nombre&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Dirección&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Ciudad&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Provincia&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" y="30" as="geometry" />
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-5" parent="7bdyYe0ZU_4q4Un0UnQl-9" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="id_proveedor&amp;nbsp; INTEGER PK&lt;div&gt;nombre&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;direccion&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;ciudad&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;provincia&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" y="30" as="geometry" />
         </mxCell>
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-10" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="110" width="160" x="230" y="715" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-7" parent="7bdyYe0ZU_4q4Un0UnQl-10" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Pieza" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-7" parent="7bdyYe0ZU_4q4Un0UnQl-10" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="piezas" vertex="1">
           <mxGeometry height="30" width="160" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-8" parent="7bdyYe0ZU_4q4Un0UnQl-10" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Id INT PRIMARY KEY&lt;div&gt;Nombre TEXT&lt;/div&gt;&lt;div&gt;Color&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Precio FLOAT&lt;/div&gt;&lt;div&gt;Categoria_id INT FOREIGN KEY&lt;/div&gt;" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-8" parent="7bdyYe0ZU_4q4Un0UnQl-10" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="id_pieza INTEGER PK&lt;div&gt;nombre TEXT&lt;/div&gt;&lt;div&gt;color&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;TEXT&lt;/span&gt;&lt;/div&gt;&lt;div&gt;precio NUMERIC&lt;/div&gt;&lt;div&gt;id_categoria INTEGER FK&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="160" y="30" as="geometry" />
         </mxCell>
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-11" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="110" width="120" x="520" y="700" as="geometry" />
+          <mxGeometry height="110" width="120" x="520" y="715" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-12" parent="7bdyYe0ZU_4q4Un0UnQl-11" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Categoría" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-12" parent="7bdyYe0ZU_4q4Un0UnQl-11" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="categorias" vertex="1">
           <mxGeometry height="30" width="120" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-13" parent="7bdyYe0ZU_4q4Un0UnQl-11" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Id INT PRIMARY KEY&lt;div&gt;Nombre TEXT&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-13" parent="7bdyYe0ZU_4q4Un0UnQl-11" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="id_categoria INTEGER PK&lt;br&gt;&lt;div&gt;nombre TEXT&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="120" y="30" as="geometry" />
         </mxCell>
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="N" vertex="1">
@@ -37,14 +37,18 @@
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-19" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="110" width="150" x="235" y="480" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-20" parent="7bdyYe0ZU_4q4Un0UnQl-19" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Suministros" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-20" parent="7bdyYe0ZU_4q4Un0UnQl-19" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=10;fontColor=#1B1F24;fillColor=#EEF4FF;" value="suministros" vertex="1">
           <mxGeometry height="30" width="150" as="geometry" />
         </mxCell>
-        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-21" parent="7bdyYe0ZU_4q4Un0UnQl-19" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;Id_suministro INT PRIMARY KEY&lt;/div&gt;&lt;div&gt;Proveedor_id INT FOREIGN KEY&lt;/div&gt;&lt;div&gt;Pieza_id INT FOREIGN KEY&lt;/div&gt;&lt;div&gt;Cantidad INT&lt;/div&gt;&lt;div&gt;Fecha DATETIME&lt;/div&gt;" vertex="1">
+        <mxCell id="7bdyYe0ZU_4q4Un0UnQl-21" parent="7bdyYe0ZU_4q4Un0UnQl-19" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=8;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;id_suministro INTEGER PK&lt;/div&gt;&lt;div&gt;id_proveedor INTEGER FK&amp;nbsp;&lt;/div&gt;&lt;div&gt;id_pieza INTEGER FK&lt;/div&gt;&lt;div&gt;cantidad INTEGER&lt;/div&gt;&lt;div&gt;fecha DATE&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="150" y="30" as="geometry" />
         </mxCell>
         <mxCell id="7bdyYe0ZU_4q4Un0UnQl-14" edge="1" parent="1" source="7bdyYe0ZU_4q4Un0UnQl-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=classic;endFill=1;endSize=7;startArrow=classic;startFill=1;entryX=1.013;entryY=0.308;entryDx=0;entryDy=0;entryPerimeter=0;" target="7bdyYe0ZU_4q4Un0UnQl-8">
-          <mxGeometry relative="1" x="-0.0703" as="geometry">
+          <mxGeometry relative="1" x="-0.0646" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="770" />
+              <mxPoint x="450" y="770" />
+            </Array>
             <mxPoint x="400" y="710" as="targetPoint" />
           </mxGeometry>
         </mxCell>
