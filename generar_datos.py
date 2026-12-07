@@ -15,7 +15,7 @@ Faker.seed(42)
 fake = Faker("es_ES")
 
 
-# 2. CREAR BASE DE DATOS DESDE CERO
+# Base de datos
 
 
 os.makedirs("data", exist_ok=True)
