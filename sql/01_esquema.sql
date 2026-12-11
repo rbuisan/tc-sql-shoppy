@@ -8,7 +8,7 @@ CREATE TABLE categorias(
 );
 CREATE TABLE proveedores(
     id_proveedor INTEGER PRIMARY KEY,
-    nombre TEXT NOT NULL,  --dos empresas si podrían llamarse igual
+    nombre TEXT NOT NULL UNIQUE,  -- razón social: no puede haber dos empresas con el mismo nombre legal
     direccion TEXT NOT NULL,
     ciudad TEXT NOT NULL,
     provincia TEXT NOT NULL 
