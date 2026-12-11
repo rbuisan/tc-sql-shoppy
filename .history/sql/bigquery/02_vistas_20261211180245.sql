@@ -1,0 +1,1 @@
+CREATE OR REPLACE VIEW shoppy.vw_suministros_detalle
