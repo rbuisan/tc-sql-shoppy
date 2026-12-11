@@ -56,4 +56,4 @@ FROM `shoppy.vw_suministros_detalle`
 GROUP BY
     id_pieza
 HAVING
-    COUNT(DISTINCT id_proveedor) = 5;
+    COUNT(DISTINCT id_proveedor) = 1;
