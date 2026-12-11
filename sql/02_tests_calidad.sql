@@ -42,7 +42,6 @@ WHERE id_suministro IS NULL
    OR id_proveedor IS NULL
    OR id_pieza IS NULL
    OR cantidad IS NULL
-   OR precio IS NULL
    OR fecha IS NULL;
 
 
@@ -72,7 +71,7 @@ WHERE cantidad <= 0;
 
 -- Precios negativos
 SELECT *
-FROM suministros
+FROM piezas
 WHERE precio < 0;
 
 -- Fechas futuras
