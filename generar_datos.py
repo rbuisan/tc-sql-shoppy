@@ -180,6 +180,20 @@ for i in range(3000):
     ))
 
 
+# --- Crear pieza con un único proveedor ---
+
+cursor.execute("""
+    INSERT INTO piezas (nombre, color, precio, id_categoria)
+    VALUES (?, ?, ?, ?)
+""", ("Pieza Unico Proveedor", "Negro", 25.50, 1))
+
+id_pieza_unica = cursor.lastrowid
+
+cursor.execute("""
+    INSERT INTO suministros (id_proveedor, id_pieza, cantidad, fecha)
+    VALUES (?, ?, ?, ?)
+""", (1, id_pieza_unica, 10, "2026-01-15"))
+
 # 7. GUARDAR LOS DATOS GENERADOS
 
 conn.commit()
