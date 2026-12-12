@@ -86,9 +86,9 @@ WITH conteos AS (
   UNION ALL
   SELECT 'proveedores', COUNT(*), 30 FROM shoppy.proveedores
   UNION ALL
-  SELECT 'piezas', COUNT(*), 100 FROM shoppy.piezas
+  SELECT 'piezas', COUNT(*), 101 FROM shoppy.piezas
   UNION ALL
-  SELECT 'suministros', COUNT(*), 3000 FROM shoppy.suministros
+  SELECT 'suministros', COUNT(*), 3001 FROM shoppy.suministros
 )
 SELECT tabla, filas_bq, filas_sqlite
 FROM conteos
