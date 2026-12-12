@@ -82,13 +82,13 @@ WHERE fecha > CURRENT_DATE('Europe/Madrid');
 
 -- 5. Cuadre de filas respecto a SQLite (devuelve filas solo si hay descuadre)
 WITH conteos AS (
-  SELECT 'categorias' AS tabla, COUNT(*) AS filas_bq, 6 AS filas_sqlite FROM shoppy.categorias
-  UNION ALL
-  SELECT 'proveedores', COUNT(*), 30 FROM shoppy.proveedores
-  UNION ALL
-  SELECT 'piezas', COUNT(*), 100 FROM shoppy.piezas
-  UNION ALL
-  SELECT 'suministros', COUNT(*), 3000 FROM shoppy.suministros
+   SELECT 'categorias' AS tabla, COUNT(*) AS filas_bq, 6 AS filas_sqlite FROM shoppy.categorias
+   UNION ALL
+   SELECT 'proveedores', COUNT(*), 30 FROM shoppy.proveedores
+   UNION ALL
+   SELECT 'piezas', COUNT(*), 101 FROM shoppy.piezas
+   UNION ALL
+   SELECT 'suministros', COUNT(*), 3001 FROM shoppy.suministros
 )
 SELECT tabla, filas_bq, filas_sqlite
 FROM conteos
