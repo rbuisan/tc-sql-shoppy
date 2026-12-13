@@ -24,7 +24,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | I · Murder Mystery | | | | |
 | II · Diseño del modelo | | | | |
 | II · Esquema SQL | | | | |
-| II · Datos sintéticos y tests | | | | |
+| II · Datos sintéticos y tests | Sonia | 2 | varios | El razonamiento sí, pero me tendría que volver a ayudar para saber ciertos comandos |
 | III · BigQuery | Brian Iraizós| 3| varios| Parcialmente al entender sin  tener interiorizada la práctica, pero con gran apoyo de IA|
 
 ## Registro de prompts
