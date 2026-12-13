@@ -25,13 +25,15 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | I · Murder Mystery | | | | |
 | II · Diseño del modelo | Alba Fernández | 1 | algunos | Ahora sí. La IA me ayudó a entender algunas correcciones |
 | II · Esquema SQL | Alba Fernández | 1 | Varios | Si.Yo lo escribí todo, la IA me ayudo a corregír errores |
-| II · Datos sintéticos y tests | | | | |
+| II · Datos sintéticos y tests | Sonia | 2 | varios | El razonamiento sí, pero me tendría que volver a ayudar para saber ciertos comandos |
 | III · BigQuery | Brian Iraizós| 3| varios| Parcialmente al entender sin  tener interiorizada la práctica, pero con gran apoyo de IA|
 
 ## Registro de prompts
 
 Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
+
 Brian
+
 1.  Cómo crear tablas
 2. Cómo crear vistas
 3. Cómo crear consultas
