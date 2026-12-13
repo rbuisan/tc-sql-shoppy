@@ -9,7 +9,7 @@ Proyecto práctico dividido en tres bloques: investigación SQL (*Murder Mystery
 ## Estructura del repositorio
 
 ```text
-├── datos/
+├── data/
 │   ├── shoppy.db                 # Base de datos SQLite de Shoppy
 │   └── sql-murder-mystery.db     # Base de datos del caso policial
 ├── docs/
@@ -25,6 +25,9 @@ Proyecto práctico dividido en tres bloques: investigación SQL (*Murder Mystery
 ├── 01_Murder_Mystery.ipynb       # Parte I: resolución del caso
 ├── 02_Modelo_Shoppy.ipynb        # Parte II: creación, datos sintéticos y tests
 ├── 03_Shoppy_BigQuery.ipynb      # Parte III: carga, vistas y análisis
+├── generar_datos.py              # Generación de datos sintéticos
+├── pyproject.toml                # Configuración del proyecto y dependencias
+├── uv.lock                       # Versiones bloqueadas del entorno (uv)
 └── AI_LOG.md                     # Registro detallado del uso de IA
 ```
 
@@ -44,11 +47,21 @@ Proyecto práctico dividido en tres bloques: investigación SQL (*Murder Mystery
 | **Coste** | Sin coste | Por bytes leídos |
 
 ---
+## Configuración (BigQuery)
+
+ID del proyecto de BigQuery: shoppy-tc-grupo3
 
 ## Cómo ejecutarlo en VS Code
 
 1. Abre la carpeta del proyecto en **Visual Studio Code** (con el entorno de Python/Jupyter y la extensión de SQLite si la usas para explorar `datos/*.db` o ejecutar `sql/*.sql`).
-2. Ejecuta las celdas de los notebooks en orden:
+
+2. Sincroniza el entorno y genera los datos:
+
+  ```bash
+uv sync
+uv run python generar_datos.py
+   
+4. Ejecuta las celdas de los notebooks en orden:
    - `01_Murder_Mystery.ipynb`
    - `02_Modelo_Shoppy.ipynb` (crea/puebla `datos/shoppy.db` y ejecuta las comprobaciones de calidad)
    - `03_Shoppy_BigQuery.ipynb`
