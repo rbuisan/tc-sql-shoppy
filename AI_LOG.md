@@ -22,7 +22,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 | Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podríais repetir sin IA? (sí / en parte / no) |
 |---|---|---|---|---|
-| I · Murder Mystery | | | | |
+| I · Murder Mystery | Raul Buisan| 1 | 1 | Sí |
 | II · Diseño del modelo | Alba Fernández | 1 | algunos | Ahora sí. La IA me ayudó a entender algunas correcciones |
 | II · Esquema SQL | Alba Fernández | 1 | Varios | Si.Yo lo escribí todo, la IA me ayudo a corregír errores |
 | II · Datos sintéticos y tests | Sonia | 2 | varios | El razonamiento sí, pero me tendría que volver a ayudar para saber ciertos comandos |
@@ -34,7 +34,7 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 
 Brian
 
-1.  Cómo crear tablas
+1. Cómo crear tablas
 2. Cómo crear vistas
 3. Cómo crear consultas
 4. Qué hace test de calidad y qué esperar
@@ -108,3 +108,13 @@ Alba
 - **Cambios:** quité lo que no entendía y me quedé con una versión corta que pudiera explicar en la presentación.
 - **Comprobación:** revisión del equipo en el PR.
 - **Decisión propia:** no separar ciudad y provincia, y añadir UNIQUE al nombre del proveedor tras hablarlo con el equipo.
+
+Raul
+
+###
+- **Objetivo:** escribir un método de python que ejecute los test de calidad
+- **Prompt:** Crea una expresión regular que extraiga una query SQL empezando con SELECT y terminando con ;
+- **Respuesta relevante:** tests = re.findall(r"SELECT\b.*?(?=;)", text, flags=re.IGNORECASE | re.DOTALL)
+- **Cambios:** Utilicé el resultado para iterar por las queries y ejecutarlas
+- **Comprobación:** Las pruebas se ejecutan correctamente desde el notebook
+- **Decisión propia:** Todo lo demás del snippet the python 'Tests de calidad'
